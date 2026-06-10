@@ -1,0 +1,9 @@
+
+===== PHISHING ANALYSIS REPORT =====
+
+Sender: security-update@amaz0n-support.com
+Receiver: victim@gmail.com
+Subject: Account Suspended
+URLs: ['http://fake-amazon-login.com']
+
+Risk Score: 100

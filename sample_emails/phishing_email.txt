@@ -1,0 +1,14 @@
+From: security-update@amaz0n-support.com
+To: victim@gmail.com
+Subject: Account Suspended
+
+Dear Customer,
+
+Your account has been suspended.
+
+Please verify immediately:
+
+http://fake-amazon-login.com
+
+Regards,
+Amazon Security Team
